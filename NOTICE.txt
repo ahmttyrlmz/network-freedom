@@ -1,0 +1,7 @@
+Copyright (c) 2026 Ahmet Yorulmaz.
+
+The source code and associated documentation are licensed under the terms of the included LICENSE file. The MIT License permits reuse, modification and redistribution, including commercial use, subject to preservation of the required copyright and permission notices.
+
+This notice does not impose additional restrictions on licensed material or revoke any previously granted permission. Third-party components remain subject to their respective licenses. Please identify modifications accurately and do not imply endorsement or affiliation.
+
+Project portfolio: https://ahmttyrlmz.github.io/
