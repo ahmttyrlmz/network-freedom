@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "network-freedom-toolkit"
+version = "0.1.0"
+description = "Read-only DNS, TCP and TLS diagnostics"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+network-freedom = "network_freedom.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["network_freedom*"]
